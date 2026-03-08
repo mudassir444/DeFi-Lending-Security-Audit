@@ -1,0 +1,27 @@
+# Compiler files
+cache/
+out/
+
+# Ignores development broadcast logs
+broadcast/
+broadcast/*/
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+
+# Node modules
+node_modules/
+
+# Coverage
+lcov.info
+coverage/
+
+# Slither
+slither-output/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+{
+    "filter_paths": "src",
+    "detectors_to_exclude": "naming-convention,solc-version",
+    "exclude_informational": false,
+    "exclude_low": false,
+    "exclude_medium": false,
+    "exclude_high": false,
+    "json": "analysis/slither-output.json",
+    "sarif": "analysis/slither-output.sarif",
+    "disable_color": false,
+    "show_ignored_findings": false
+}
