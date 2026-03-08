@@ -1,27 +1,93 @@
-# Compiler files
-cache/
-out/
+# ============================================================
+#  DeFi Lending Security Audit — .gitignore
+# ============================================================
 
-# Ignores development broadcast logs
+# ── Foundry build artifacts ─────────────────────────────────
+cache/
+cache_forge/
+out/
+artifacts/
+
+# ── Broadcast / deployment logs ─────────────────────────────
 broadcast/
 broadcast/*/
 
-# Docs
-docs/
-
-# Dotenv file
-.env
-
-# Node modules
-node_modules/
-
-# Coverage
+# ── Coverage reports ─────────────────────────────────────────
 lcov.info
 coverage/
+coverage.json
 
-# Slither
+# ── Gas snapshots (generated, not source-controlled) ────────
+.gas-snapshot
+
+# ── Static analysis output ──────────────────────────────────
 slither-output/
+slither-output.json
+slither-output.sarif
+*.sarif
 
-# OS files
+# ── 🔐 SENSITIVE — Environment & Secrets ────────────────────
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+*.pem
+*.key
+*.p12
+*.pfx
+keystore/
+keystore.json
+mnemonic.txt
+seed.txt
+private_key.txt
+secrets.json
+secrets.toml
+deployment-keys.json
+
+# ── Node / package managers ─────────────────────────────────
+node_modules/
+.pnp
+.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── OS generated files ──────────────────────────────────────
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
+desktop.ini
+
+# ── IDE & editor files ──────────────────────────────────────
+.vscode/settings.json
+.vscode/*.code-workspace
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*~
+
+# ── Temporary & log files ───────────────────────────────────
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ── Python (Slither deps) ───────────────────────────────────
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+
+# NOTE: .env.example IS committed intentionally — it contains
+# only placeholder values and serves as a reference template.
